@@ -1,0 +1,40 @@
+:root {
+    --primary: #6F4E37;
+    --secondary: #C4A484;
+    --light: #F5F5F5;
+    --dark: #333;
+}
+
+.bg-coffee {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('images/шапка.jfif');
+    background-size: cover;
+    background-position: center;
+}
+
+.menu-item {
+    transition: transform 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+}
+
+
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background-color: #5a3c2a;
+    border-color: #5a3c2a;
+}
+
+.text-primary {
+    color: var(--primary) !important;
+}
+
+.bg-primary {
+    background-color: var(--primary) !important;
+}
